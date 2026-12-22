@@ -4,7 +4,7 @@ Public company lists from Scott King's research into how websites show up to AI 
 
 Each study gets its own folder. The lists show which sites were measured. They do not include the measurement results.
 
-The measurement results are at https://thescottking.com/what-ai-search-engines-see-b2b-software-websites
+The October 2026 measurement results are at https://thescottking.com/what-ai-search-engines-see-b2b-software-websites
 
 By [Scott King](https://thescottking.com) · [LinkedIn](https://www.linkedin.com/in/thescottking/)
 
@@ -13,6 +13,7 @@ By [Scott King](https://thescottking.com) · [LinkedIn](https://www.linkedin.com
 | Folder | What it is | Sites | Measured |
 |---|---|---|---|
 | [`2026-10-ai-crawler-access`](2026-10-ai-crawler-access/) | B2B software and services company websites checked for AI crawler access, llms.txt, structured data and related signals | 3,925 | October 2026 |
+| [`2026-12-msp-ai-crawler-access`](2026-12-msp-ai-crawler-access/) | US managed service provider (MSP) websites checked for the same signals. Built from a company database search, so a few may not be MSPs | 421 | December 2026 |
 
 ## Columns (`companies.csv`)
 
