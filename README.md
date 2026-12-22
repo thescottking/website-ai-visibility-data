@@ -13,7 +13,7 @@ By [Scott King](https://thescottking.com) · [LinkedIn](https://www.linkedin.com
 | Folder | What it is | Sites | Measured |
 |---|---|---|---|
 | [`2026-10-ai-crawler-access`](2026-10-ai-crawler-access/) | B2B software and services company websites checked for AI crawler access, llms.txt, structured data and related signals | 3,925 | October 2026 |
-| [`2026-12-msp-ai-crawler-access`](2026-12-msp-ai-crawler-access/) | US managed service provider (MSP) websites checked for the same signals. Built from a company database search, so a few may not be MSPs | 421 | December 2026 |
+| [`2026-12-msp-crawler-access`](2026-12-msp-crawler-access/) | US managed service provider (MSP) websites checked for the same signals. Built from a company database search, so a few may not be MSPs | 421 | December 2026 |
 
 ## Columns (`companies.csv`)
 
@@ -27,6 +27,8 @@ By [Scott King](https://thescottking.com) · [LinkedIn](https://www.linkedin.com
 | `naics_codes` | NAICS industry codes, separated by `\|` when there is more than one |
 | `founded_year` | Year founded, where known |
 | `city`, `state`, `country` | Headquarters location, where known (often blank) |
+
+The December 2026 MSP list has only `name`, `domain` and `website_url`.
 
 Rows are sorted alphabetically by company name. The order carries no meaning.
 
